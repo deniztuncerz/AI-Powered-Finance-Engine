@@ -9,6 +9,34 @@
 
 **Money-Tracking** platformu, akıllı ve çok kiracılı (multi-tenant) bir finansal yönetim ekosistemi olarak tasarlanmıştır. Projenin birincil hedefi, gelişmiş Yapay Zeka (AI) yeteneklerini kullanarak manuel veri girişi zorluklarını tamamen ortadan kaldırmaktır. Sistem; bilgisayarlı görü (computer vision) ve doğal dil işleme (NLP) teknolojilerinden faydalanarak yüklenen medyaları (fiş, fatura, kredi kartı ekstreleri) otonom olarak analiz eder, kritik finansal parametreleri ayıklar ve bu yapılandırılmış veriyi gerçek zamanlı olarak uygulamanın ilgili modüllerine entegre eder. Bu proje, ölçeklenebilirlik, veri güvenliği ve kusursuz yazılım-AI adaptasyonunu ön planda tutarak modern yazılım mühendisliği prensiplerinin kurumsal düzeyde bir temsilini sunmaktadır.
 
+## Ekran Görüntüleri
+
+<div align="center">
+  <img src="screenshots/02-dashboard.png" alt="Dashboard" width="800"/>
+  <p><em>Ana Finansal Pano (Dashboard)</em></p>
+</div>
+
+<details>
+<summary><strong>Daha Fazla Ekran Görüntüsü Görüntüle</strong></summary>
+
+<div align="center">
+  <img src="screenshots/03-transactions.png" alt="İşlemler" width="800"/>
+  <p><em>İşlem ve Gider Yönetimi</em></p>
+  
+  <img src="screenshots/04-debts.png" alt="Borç Simülatörü" width="800"/>
+  <p><em>İnteraktif Borç Simülatörü</em></p>
+
+  <img src="screenshots/05-subscriptions.png" alt="Abonelikler" width="800"/>
+  <p><em>Abonelik Yaşam Döngüsü Takibi</em></p>
+
+  <img src="screenshots/06-ocr.png" alt="Yapay Zeka OCR Fatura Analizi" width="800"/>
+  <p><em>Yapay Zeka Destekli OCR & Fatura Analizi</em></p>
+
+  <img src="screenshots/01-welcome.png" alt="Açılış Sayfası" width="800"/>
+  <p><em>Açılış Sayfası (Landing Page)</em></p>
+</div>
+</details>
+
 ## 2. Sektörel Değer ve Temel Yetkinlikler
 
 Bu mimari tasarım, aşağıdaki temel mühendislik yetkinliklerini sergileyerek kurumsal teknoloji sektörleri (FinTech, SaaS, Savunma vb.) için üretime hazır (production-ready) bir altyapı sunduğumu kanıtlamaktadır:
